@@ -1,0 +1,56 @@
+{
+  "info": {
+    "name": "SmartTracker API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get Activities",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/activities",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["activities"]
+        }
+      }
+    },
+    {
+      "name": "Post Activity",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"latitude\": 37.7749,\n  \"longitude\": -122.4194,\n  \"timestamp\": \"2025-12-02T12:00:00Z\",\n  \"imageBase64\": \"<base64 string>\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/activities",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["activities"]
+        }
+      }
+    },
+    {
+      "name": "Delete Activity",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/activities/:id",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["activities", ":id"]
+        }
+      }
+    }
+  ]
+}
